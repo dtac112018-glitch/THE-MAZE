@@ -26,6 +26,6 @@ THIS PROGRAM CAN TRIGGER A **REAL LINUX KERNEL PANIC** WHEN REACHING THE FINAL S
 
 ## 📥 INSTALLATION (COPY & PASTE THESE COMMANDS!)
 ```bash
-git clone https://github.com/YOUR_USERNAME/horror-maze-kernel-panic.git
-cd horror-maze-kernel-panic
+git clone https://github.com/dtac112018-glitch/THE-MAZE.git
+cd THE-MAZE
 python3 maze_tk.py
